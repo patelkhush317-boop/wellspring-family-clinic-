@@ -1,0 +1,86 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="WellSpring Family Clinic — community healthcare, appointments, BMI tool and contact." />
+  <title>WellSpring Family Clinic — Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="WellSpring Family Clinic homepage">
+        <span class="logo-mark">WS</span>
+        <span class="logo-text">WellSpring</span>
+      </a>
+      <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+        ☰
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="bmi.html">BMI Calculator</a></li>
+          <li><a href="appointment.html">Appointment</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Welcome to WellSpring Family Clinic</h1>
+        <p>Your community health partner in Melbourne — affordable, professional, family-focused care.</p>
+        <a href="appointment.html" class="btn primary">Book Appointment</a>
+      </div>
+    </section>
+
+    <section class="services-preview container" aria-labelledby="services-heading">
+      <h2 id="services-heading">Our Key Services</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>General Practice</h3>
+          <p>Routine checkups, illness diagnosis and ongoing care for the whole family.</p>
+        </article>
+        <article class="card">
+          <h3>Family Health</h3>
+          <p>Paediatrics, women's health and preventive family medicine.</p>
+        </article>
+        <article class="card">
+          <h3>Immunizations</h3>
+          <p>Child and adult immunisations, travel vaccines and vaccine records.</p>
+        </article>
+      </div>
+      <p class="center"><a href="services.html" class="btn">See all services</a></p>
+    </section>
+
+    <section class="clinic-times container" aria-labelledby="times-heading">
+      <h2 id="times-heading">Clinic Times</h2>
+      <table class="times-table" role="table" aria-label="Clinic opening hours">
+        <thead>
+          <tr><th>Day</th><th>Open</th><th>Close</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Mon–Fri</td><td>08:30</td><td>17:30</td></tr>
+          <tr><td>Saturday</td><td>09:00</td><td>12:00</td></tr>
+          <tr><td>Sunday</td><td>Closed</td><td>-</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> WellSpring Family Clinic — Created by Khush Patel</p>
+      <p><a href="contact.html">Contact us</a> · <a href="about.html">About</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

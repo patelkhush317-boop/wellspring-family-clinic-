@@ -1,0 +1,76 @@
+ 
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Book Appointment — WellSpring</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">WS</span><span class="logo-text">WellSpring</span></a>
+      <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="bmi.html">BMI Calculator</a></li>
+          <li><a href="appointment.html" class="active">Appointment</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <h1>Book an Appointment</h1>
+      <p>Please complete the form below. This is a simulated booking (no backend).</p>
+
+      <form id="appointment-form" class="form card" novalidate>
+        <div class="form-row">
+          <label for="fullname">Full name</label>
+          <input id="fullname" name="fullname" type="text" required>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" pattern="^[0-9 +()-]{6,20}$" required>
+        </div>
+
+        <div class="form-row">
+          <label for="appt-date">Preferred date</label>
+          <input id="appt-date" name="date" type="date" required>
+        </div>
+
+        <div class="form-row">
+          <label for="reason">Reason (optional)</label>
+          <textarea id="reason" name="reason" rows="3"></textarea>
+        </div>
+
+        <div class="form-row">
+          <button type="submit" class="btn primary">Request Appointment</button>
+        </div>
+
+        <div id="appointment-feedback" class="form-feedback" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year4"></span> WellSpring Family Clinic</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

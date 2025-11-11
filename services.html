@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WellSpring — Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="WellSpring Family Clinic homepage">
+        <span class="logo-mark">WS</span><span class="logo-text">WellSpring</span>
+      </a>
+
+      <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+
+      <nav id="main-nav" class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html" class="active" aria-current="page">Services</a></li>
+          <li><a href="bmi.html">BMI Calculator</a></li>
+          <li><a href="appointment.html">Appointment</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero small-hero" aria-labelledby="services-hero">
+      <div class="container">
+        <h1 id="services-hero">Our Medical Services</h1>
+        <p>Comprehensive care for families in Melbourne.</p>
+      </div>
+    </section>
+
+    <section class="container services-list" aria-labelledby="services-list-heading">
+      <h2 id="services-list-heading" class="visually-hidden">Services list</h2>
+
+      <article class="service card">
+        <h3>General Practice</h3>
+        <p>Diagnosis and management of acute and chronic illnesses, health checks and chronic disease plans.</p>
+      </article>
+
+      <article class="service card">
+        <h3>Women's &amp; Children's Health</h3>
+        <p>Antenatal advice, childhood development checks, immunisations and family planning support.</p>
+      </article>
+
+      <article class="service card">
+        <h3>Immunisations &amp; Travel Medicine</h3>
+        <p>Vaccination schedules, travel vaccines and pre-travel health advice.</p>
+      </article>
+
+      <article class="service card">
+        <h3>Minor Procedures</h3>
+        <p>Skin lesion removal, suturing and wound care performed in-clinic where safe and appropriate.</p>
+      </article>
+
+      <article class="service card">
+        <h3>Preventive Health</h3>
+        <p>Health checks, screening, smoking cessation and vaccination programs to keep your family healthy.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year2"></span> WellSpring Family Clinic</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+
+  <style>
+    /* small helper so "visually-hidden" is available if not in style.css */
+    .visually-hidden {
+      position: absolute !important;
+      height: 1px; width: 1px;
+      overflow: hidden;
+      clip: rect(1px, 1px, 1px, 1px);
+      white-space: nowrap; /* added line */
+    }
+  </style>
+</body>
+</html>
